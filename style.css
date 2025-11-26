@@ -1,0 +1,308 @@
+/* Màu sắc chủ đạo: Xanh Y Tế */
+:root {
+    --primary-color: #007bff; /* Xanh dương đậm - màu y tế */
+    --secondary-color: #f8f9fa; /* Màu nền nhẹ */
+    --text-color: #343a40; /* Màu chữ đen xám */
+    --border-color: #ced4da;
+    --table-header-bg: #e2f0ff; /* Màu xanh nhạt cho header bảng */
+}
+
+/* Thiết lập font và box-sizing toàn cục */
+body {
+    font-family: 'Roboto', Arial, sans-serif; /* Font chuẩn, dễ đọc */
+    color: var(--text-color);
+    margin: 0;
+    padding: 0;
+    background-color: var(--secondary-color);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+}
+
+/* --- HEADER & LOGO --- */
+header {
+    background-color: var(--primary-color);
+    color: white;
+    padding: 20px 0;
+    text-align: center;
+    border-bottom: 5px solid #0056b3;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 2.2em;
+}
+
+header h2 {
+    margin: 5px 0 0;
+    font-size: 1.5em;
+    font-weight: 400;
+}
+
+.logo-container {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 10px;
+}
+
+.logo {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: white;
+    padding: 5px;
+}
+
+/* --- INPUT FORM --- */
+.input-form {
+    padding: 20px;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    margin-bottom: 20px;
+    background-color: #f9f9f9;
+}
+
+.input-form h3 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    padding-bottom: 5px;
+}
+
+.form-group {
+    margin-bottom: 15px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+
+.form-group label {
+    font-weight: bold;
+    margin-right: 20px;
+    min-width: 150px;
+}
+
+input[type="date"] {
+    padding: 8px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    font-size: 1em;
+}
+
+#group-selection {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 10px;
+}
+
+.checkbox-item {
+    display: flex;
+    align-items: center;
+}
+
+.checkbox-item input[type="checkbox"] {
+    margin-right: 5px;
+}
+
+/* --- BUTTONS --- */
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    transition: background-color 0.3s;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+.export-buttons button {
+    margin-right: 10px;
+    background-color: #28a745; /* Màu xanh lá cho nút xuất file */
+}
+
+.export-buttons button:hover {
+    background-color: #1e7e34;
+}
+
+/* --- ASSIGNMENT OUTPUT --- */
+.assignment-output {
+    margin-top: 20px;
+    padding: 20px;
+    border: 1px solid var(--primary-color);
+    border-radius: 6px;
+}
+
+.assignment-header {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.assignment-header p {
+    margin: 3px 0;
+    font-size: 0.9em;
+}
+
+.assignment-header p:first-child {
+    font-weight: bold;
+}
+
+.doc-title {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-top: 15px;
+    margin-bottom: 5px;
+    text-transform: uppercase;
+}
+
+.tan-thanh-info {
+    font-style: italic;
+    margin-bottom: 15px;
+}
+
+/* --- TABLE STYLES --- */
+#assignment-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    font-size: 0.95em;
+}
+
+#assignment-table th, #assignment-table td {
+    border: 1px solid var(--border-color);
+    padding: 10px;
+    text-align: left;
+    vertical-align: top;
+}
+
+#assignment-table th {
+    background-color: var(--table-header-bg);
+    color: var(--primary-color);
+    font-weight: bold;
+    text-align: center;
+}
+
+#assignment-table tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
+
+/* --- SIGNATURES --- */
+.signatures {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+}
+
+.signature-column {
+    width: 45%;
+    text-align: center;
+}
+
+.sign-title {
+    font-weight: bold;
+    margin: 5px 0;
+}
+
+.sign-name {
+    font-style: italic;
+    margin: 5px 0 50px;
+}
+
+/* --- FOOTER --- */
+footer {
+    text-align: center;
+    padding: 10px;
+    background-color: var(--text-color);
+    color: white;
+    font-size: 0.8em;
+    margin-top: 20px;
+}
+
+/* --- RESPONSIVENESS --- */
+@media (max-width: 768px) {
+    .container {
+        margin: 10px;
+        padding: 10px;
+    }
+
+    header h1 {
+        font-size: 1.8em;
+    }
+
+    header h2 {
+        font-size: 1.2em;
+    }
+
+    .form-group {
+        display: block;
+    }
+
+    .form-group label {
+        margin-bottom: 5px;
+        display: block;
+    }
+
+    #assignment-table th, #assignment-table td {
+        padding: 8px 5px;
+        font-size: 0.85em;
+    }
+
+    .signatures {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .signature-column {
+        width: 100%;
+    }
+}
+
+/* --- PRINT STYLES (for PDF/Word simulation) --- */
+@media print {
+    body {
+        font-family: 'Times New Roman', serif; /* Font hành chính khi in */
+        color: #000;
+        background-color: white;
+        margin: 0;
+        padding: 0;
+    }
+
+    .container, .assignment-output {
+        box-shadow: none;
+        border: none;
+        padding: 0;
+        max-width: 100%;
+    }
+
+    header, footer, .input-form, .export-buttons {
+        display: none; /* Ẩn các thành phần không cần thiết khi in */
+    }
+
+    .assignment-header {
+        text-align: center;
+    }
+    
+    .assignment-header p:nth-child(2) {
+        margin-bottom: 20px; /* Thêm khoảng cách sau dòng Hạnh phúc */
+    }
+
+    #assignment-table {
+        font-size: 12pt;
+    }
+
+    #assignment-table th, #assignment-table td {
+        border-color: #000;
+    }
+}

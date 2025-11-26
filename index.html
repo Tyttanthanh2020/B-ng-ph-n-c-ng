@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phân Công Nhiệm Vụ Trạm Y Tế Xã Tân Thanh</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="logo-container">
+            <img src="logo_tan_thanh.png" alt="Logo Trạm Y Tế Xã Tân Thanh" class="logo">
+        </div>
+        <h1>Hệ Thống Phân Công Nhiệm Vụ Tự Động</h1>
+        <h2>TRẠM Y TẾ XÃ TÂN THANH</h2>
+    </header>
+
+    <div class="container">
+        <div class="input-form">
+            <h3>🗓️ Thiết Lập Phân Công</h3>
+            <div class="form-group">
+                <label for="assignment-date">Chọn Ngày Phân Công:</label>
+                <input type="date" id="assignment-date" required>
+            </div>
+
+            <div class="form-group">
+                <label>Chọn Nhóm Cần Phân Công:</label>
+                <div id="group-selection">
+                    </div>
+            </div>
+
+            <button id="generate-btn">Tạo Bảng Phân Công Tự Động</button>
+        </div>
+
+        <hr>
+
+        <div id="assignment-output" class="assignment-output" style="display: none;">
+            <div class="assignment-header">
+                <p>CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</p>
+                <p>Độc lập - Tự do - Hạnh phúc</p>
+                <hr style="width: 50%; border-top: 1px solid #000; margin: 5px auto;">
+                <p class="doc-title">BẢNG PHÂN CÔNG NHIỆM VỤ NGÀY <span id="display-date"></span></p>
+                <p class="tan-thanh-info">(Áp dụng tại Trạm Y tế Xã Tân Thanh)</p>
+            </div>
+
+            <table id="assignment-table">
+                <thead>
+                    <tr>
+                        <th style="width: 5%;">STT</th>
+                        <th style="width: 20%;">Họ Tên Cán Bộ</th>
+                        <th style="width: 45%;">Nhiệm Vụ</th>
+                        <th style="width: 20%;">Kết Quả Mong Đợi</th>
+                        <th style="width: 10%;">Thời Gian Báo Cáo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    </tbody>
+            </table>
+
+            <div class="signatures">
+                <div class="signature-column">
+                    <p class="sign-title">Người Lập Bảng</p>
+                    <p class="sign-name">(Ký, ghi rõ họ tên)</p>
+                </div>
+                <div class="signature-column">
+                    <p class="sign-title">Trưởng Trạm Y Tế Xã Tân Thanh</p>
+                    <p class="sign-name">Bác sĩ Vũ Đình Kỷ</p>
+                    <p style="height: 50px;"></p>
+                    <p class="sign-title">(Ký, đóng dấu)</p>
+                </div>
+            </div>
+
+            <div class="export-buttons">
+                <button id="export-word-btn" onclick="exportToWord()">Xuất file Word (Simulated)</button>
+                <button id="export-pdf-btn" onclick="exportToPDF()">Xuất file PDF (Simulated)</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 Trạm Y Tế Xã Tân Thanh - Hệ Thống Quản Lý Nội Bộ</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
